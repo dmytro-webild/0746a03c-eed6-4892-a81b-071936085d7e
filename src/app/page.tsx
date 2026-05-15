@@ -64,7 +64,7 @@ export default function LandingPage() {
           href: "#products",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/person-cafe-enjoying-book_23-2150064696.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/person-cafe-enjoying-book_23-2150064696.jpg?_wi=1"
       imageAlt="Artisanal coffee experience"
       mediaAnimation="slide-up"
       avatars={[
@@ -120,7 +120,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="A Legacy of Local Flavor"
       description="At Eon Coffee, we believe that coffee is more than just caffeine; it's a bridge between communities. Our small-batch roasting process is dedicated to preserving the unique characteristics of every origin, ensuring that every cup tells a story of craftsmanship and dedication."
-      imageSrc="http://img.b2bpic.net/free-photo/side-view-smiley-people-antique-store_23-2149640700.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/side-view-smiley-people-antique-store_23-2149640700.jpg?_wi=1"
       imageAlt="Our roasting process"
     />
   </div>
@@ -137,7 +137,7 @@ export default function LandingPage() {
           name: "Eon Signature Roast",
           price: "$18",
           variant: "Whole Bean",
-          imageSrc: "http://img.b2bpic.net/free-photo/metallic-coffee-bag-with-coffee-beans_1232-1357.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/metallic-coffee-bag-with-coffee-beans_1232-1357.jpg?_wi=1",
         },
         {
           id: "2",
@@ -195,7 +195,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/coffee-beans-powder-wooden-spoons_114579-20014.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/person-cafe-enjoying-book_23-2150064696.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/person-cafe-enjoying-book_23-2150064696.jpg?_wi=2",
           imageAlt: "single origin coffee bag packaging",
         },
         {
@@ -207,7 +207,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-photo/cloth-bag-with-coffee-beans_23-2148937262.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-smiley-people-antique-store_23-2149640700.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/side-view-smiley-people-antique-store_23-2149640700.jpg?_wi=2",
           imageAlt: "single origin coffee bag packaging",
         },
         {
@@ -219,7 +219,7 @@ export default function LandingPage() {
           phoneTwo: {
             imageSrc: "http://img.b2bpic.net/free-vector/hand-drawn-coffee-plantation-vertical-business-card_23-2149406688.jpg",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/metallic-coffee-bag-with-coffee-beans_1232-1357.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/metallic-coffee-bag-with-coffee-beans_1232-1357.jpg?_wi=2",
           imageAlt: "single origin coffee bag packaging",
         },
       ]}
